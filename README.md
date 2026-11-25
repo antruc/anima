@@ -19,7 +19,7 @@ sightings. Anima is a desktop app that goes through a
 folder of camera trap images and videos, detects animals and people with
 [MegaDetector v6](https://github.com/microsoft/CameraTraps), and copies only
 the files where one appears to a separate folder. The originals are never
-moved or modified.
+moved or modified
 
 ```
 SD card dump: 2,431 files ──► Anima ──► Output folder: 187 files with an animal or a person
@@ -30,7 +30,7 @@ SD card dump: 2,431 files ──► Anima ──► Output folder: 187 files wit
 filters blank images and videos from trail cameras on Windows and Linux, with
 no account, no cloud upload and no internet connection. It detects animals
 and people (vehicles are ignored) and copies the matches, keeping their
-original dates. The interface is in English and Spanish.
+original dates. The interface is in English and Spanish
 
 Use it when:
 
@@ -86,13 +86,13 @@ Use it when:
 
 Only the files directly inside the input folder are processed; subfolders
 are not scanned. To process several cards, run each folder in turn into the
-same output folder.
+same output folder
 
 ## Installing
 
 Installers for Windows and Linux are on the
 [GitHub releases](https://github.com/antruc/anima/releases). They include
-Python, the model and every dependency: nothing else to install.
+Python, the model and every dependency: nothing else to install
 
 ## Building
 
@@ -144,7 +144,7 @@ Python, the model and every dependency: nothing else to install.
 
 `briefcase package` creates and builds the app first if needed. macOS is not
 supported. For other packaging formats see the
-[BeeWare tutorial](https://tutorial.beeware.org/en/latest/tutorial/tutorial-0/).
+[BeeWare tutorial](https://tutorial.beeware.org/en/latest/tutorial/tutorial-0/)
 
 ## How it works
 
@@ -164,7 +164,7 @@ file ──► frames ──► letterbox 640×640 ──► MegaDetector v6 (ON
    least `MIN_CONFIDENCE`, the file is copied with `shutil.copy2`
 
 The model loads once on the first run and is reused. Processing runs in a
-background thread, so the window stays responsive.
+background thread, so the window stays responsive
 
 ### Tuning
 
@@ -179,7 +179,7 @@ All settings are constants at the top of [src/anima/app.py](src/anima/app.py):
 The default `MIN_CONFIDENCE` is low on purpose: missing an animal is worse than copying
 an extra empty photo. Calibrate it with a folder of your own photos: pick the
 highest value that does not miss animals. Values below `0.05` have no effect,
-as the model was exported with `conf=0.05`.
+as the model was exported with `conf=0.05`
 
 ## Development
 
@@ -197,7 +197,7 @@ briefcase dev --test   # run the tests
 
 Toga has no drag and drop API, so `dnd.py` uses Toga's private `_impl`. Toga
 is pinned to `0.5.7` in [pyproject.toml](pyproject.toml) for that reason:
-check drag and drop before upgrading it.
+check drag and drop before upgrading it
 
 To regenerate the model from the original weights:
 
@@ -216,11 +216,11 @@ YOLO("MDV6-yolov10-c.pt").export(format="onnx", imgsz=640, nms=True, conf=0.05)
 
 ## License
 
-The code is under [GPL-3.0](LICENSE).
+The code is under [GPL-3.0](LICENSE)
 
 The bundled model, `MDV6-yolov10-c.onnx` (MegaDetector v6), is under
 AGPL-3.0. Anyone distributing the app with the model must also comply with
-the AGPL-3.0 terms for that part.
+the AGPL-3.0 terms for that part
 
 ## Credits
 
