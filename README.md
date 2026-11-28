@@ -11,26 +11,23 @@ with MegaDetector v6**
 ![ONNX Runtime](https://img.shields.io/badge/engine-ONNX%20Runtime-orange)
 [![License: GPL v3](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
 
+**Looking for a free app to remove empty camera trap photos offline?**
 Most camera traps (trail cameras, wildlife cameras) use a passive infrared
 (PIR) sensor that fires on a change in heat plus movement. Sun-warmed
 branches or grass moving in the wind, patches of sunlight and hot air can set
 it off too, so a single card can hold far more empty frames than real
-sightings. Anima is a desktop app that goes through a
-folder of camera trap images and videos, detects animals and people with
-[MegaDetector v6](https://github.com/microsoft/CameraTraps), and copies only
-the files where one appears to a separate folder. The originals are never
-moved or modified
+sightings
+
+Anima is a desktop app that goes through a folder of camera trap images and videos,
+detects animals and people with [MegaDetector v6](https://github.com/microsoft/CameraTraps),
+and copies only the files where one appears to a separate folder. The originals are never
+moved or modified. It works on Windows and Linux, with no account, no cloud upload and no
+internet connection. The interface is in English and Spanish
 
 ```
 SD card dump: 2,431 files ──► Anima ──► Output folder: 187 files with an animal or a person
                                         (empty triggers left behind)
 ```
-
-**Looking for a free app to remove empty camera trap photos offline?** Anima
-filters blank images and videos from trail cameras on Windows and Linux, with
-no account, no cloud upload and no internet connection. It detects animals
-and people (vehicles are ignored) and copies the matches, keeping their
-original dates. The interface is in English and Spanish
 
 Use it when:
 
