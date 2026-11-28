@@ -216,7 +216,9 @@ YOLO("MDV6-yolov10-c.pt").export(format="onnx", imgsz=640, nms=True, conf=0.05)
 
 ## License
 
-The code is under [GPL-3.0](LICENSE)
+Copyright (C) 2026 antruc
+
+Anima is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 or (at your option) any later version (GPL-3.0-or-later). It comes with no warranty
 
 The bundled model, `MDV6-yolov10-c.onnx` (MegaDetector v6), is under
 AGPL-3.0. Anyone distributing the app with the model must also comply with
