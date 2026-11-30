@@ -1,12 +1,19 @@
+[project]
+name = "anima"
+version = "1.0.0"
+description = "Keep only the camera trap photos and videos with an animal or a person"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+authors = [{ name = "Antruc", email = "admin@antruc.dev" }]
+
+[project.urls]
+# Briefcase maps `Homepage` (exact case) to its `url` setting.
+Homepage = "https://antruc.dev/anima"
+Repository = "https://github.com/antruc/anima"
+
 [tool.briefcase]
 project_name = "Anima"
 bundle = "dev.antruc"
-version = "1.0.0"
-url = "https://github.com/antruc/anima"
-license = "GPL-3.0+"
-license-files = ["LICENSE"]
-author = "Antruc"
-author_email = "admin@antruc.dev"
 
 [tool.briefcase.app.anima]
 formal_name = "Anima"
