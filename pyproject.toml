@@ -11,6 +11,9 @@ authors = [{ name = "Antruc", email = "admin@antruc.dev" }]
 Homepage = "https://antruc.dev/anima"
 Repository = "https://github.com/antruc/anima"
 
+[dependency-groups]
+dev = ["ruff"]
+
 [tool.briefcase]
 project_name = "Anima"
 bundle = "dev.antruc"
