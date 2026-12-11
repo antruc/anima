@@ -1,0 +1,5 @@
+# Default: normalize text files and use LF.
+* text=auto eol=lf
+
+# Windows batch files: use CRLF.
+*.bat text eol=crlf
