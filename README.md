@@ -213,7 +213,7 @@ YOLO("MDV6-yolov10-c.pt").export(format="onnx", imgsz=640, nms=True, conf=0.05)
 
 ## License
 
-Copyright (C) 2026 antruc
+Copyright (C) 2026 Antruc
 
 Anima is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 or (at your option) any later version (GPL-3.0-or-later). It comes with no warranty
 
